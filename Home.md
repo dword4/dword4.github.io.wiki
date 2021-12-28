@@ -22,3 +22,6 @@ Welcome to the dword4.github.io wiki!
 
 
 ##
+
+# installing a pelican theme
+pelican-theme i path/to/theme
