@@ -1,5 +1,8 @@
 Welcome to the dword4.github.io wiki!
 
+# Installing Pelican (again and again and again)
+always use `pip install pelican[markdown]` otherwise it never works right lol
+
 # Update or Add New Content (because I can never remember this stuff)
 
 ### generate content after editing markdown or config
