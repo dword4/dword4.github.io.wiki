@@ -6,10 +6,10 @@ always use `pip install pelican[markdown]` otherwise it never works right lol
 # Update or Add New Content (because I can never remember this stuff)
 
 ### generate content after editing markdown or config
-```$ pelican content/ -o output/ -s pelicanconf.conf```
+```$ pelican content/ -o output/ -s pelicanconf.py```
 
 ### commit the files/changes
-```$ git add * && git commit -am "some commit messsage"```
+```$ git add content/post/latest.md && git commit -am "some commit messsage"```
 
 ### push commits to main/master
 ```$ git push```
